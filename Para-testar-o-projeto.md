@@ -1,0 +1,2 @@
+- O serviço do Keycloak precisa ser iniciado na máquina server (pode ser localhost mesmo), com o seguinte comando docker:
+sudo docker run -p 8999:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin quay.io/keycloak/keycloak:13.0.1 (usar sudo caso seja Linux)
